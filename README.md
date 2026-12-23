@@ -12,7 +12,7 @@ Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyi
 
 ```bash
 # Proje dizinine geçin
-cd mobil_application_technical_support_system_serkan_yaylaci
+cd mobil-teknik-destek
 
 # Bağımlılıkları yükleyin (gerekirse)
 npm install
